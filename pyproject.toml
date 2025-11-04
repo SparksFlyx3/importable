@@ -1,0 +1,29 @@
+[build-system]
+# see why hatchling: https://github.com/astral-sh/uv/issues/7132
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+
+[project]
+name = "importable"
+version = "0.0.1"
+authors = [
+  { name="Marina Hartmann", email="marina.hartmann@jambit.com" },
+]
+description = "Some importable package"
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Private :: Do Not Upload"
+]
+license-files = ["LICEN[CS]E*"]
+
+dependencies = [
+  "numpy (>=2.3.0,<3.0.0)",
+  "pandas (>=2.3.0,<3.0.0)",
+]
+
+[tool.uv]
+package = true
